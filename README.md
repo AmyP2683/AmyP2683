@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hey there, I'm AmyP2683 ⚡
 
-<!--
-**AmyP2683/AmyP2683** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer · Python & FastAPI
 
-Here are some ideas to get you started:
+> Good evening 🎮 Platform engineer — Zig
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🌱 Learning Greek and Latvian
+- 🔭 Currently building a notes app
+- 🗣️ Serbian & Estonian speaker
+
+### Off the clock
+
+- ⚡ I once fixed a bug by deleting code.
+
+### Tech I use
+
+- Go & PostgreSQL
+- Go & Docker
+- HTML & CSS
+- Java
+- C
+
+### Beyond code
+
+- Big on retro computing
+- Usually outside when the weather cooperates
+
+### On my radar
+
+- databases
+- CLI design
+- testing
